@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joyeux Anniversaire de Mariage</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;600&family=Lato:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Floating particles background -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-brand">💕</div>
+        <ul class="nav-links">
+            <li><a href="#home">Accueil</a></li>
+            <li><a href="#story">Notre Histoire</a></li>
+            <li><a href="#wishes">Vœux</a></li>
+            <li><a href="#celebration">Célébration</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="heart-animation">💕</div>
+            <h1 class="title-main">Joyeux Anniversaire de Mariage</h1>
+            <p class="subtitle">Célébrant <span id="years">19</span> années d'amour</p>
+            <div class="countdown-container">
+                <div class="countdown-item">
+                    <span id="days">00</span>
+                    <small>Jours</small>
+                </div>
+                <div class="countdown-item">
+                    <span id="hours">00</span>
+                    <small>Heures</small>
+                </div>
+                <div class="countdown-item">
+                    <span id="minutes">00</span>
+                    <small>Minutes</small>
+                </div>
+                <div class="countdown-item">
+                    <span id="seconds">00</span>
+                    <small>Secondes</small>
+                </div>
+            </div>
+            <a href="#celebration" class="btn-cta">Découvrir la surprise</a>
+        </div>
+        <div class="scroll-indicator">
+            <span></span>
+        </div>
+    </section>
+
+    <!-- Story Section -->
+    <section id="story" class="story-section">
+        <div class="container">
+            <h2 class="section-title">Notre Histoire d'Amour</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot">💍</div>
+                    <div class="timeline-content">
+                        <h3>La Rencontre</h3>
+                        <p class="date">Premier chapitre</p>
+                        <p>Le jour où vos regards se sont croisés pour la première fois...</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot">💖</div>
+                    <div class="timeline-content">
+                        <h3>Le Grand Oui</h3>
+                        <p class="date">Le début de l'aventure</p>
+                        <p>Devant vos proches et votre fils, vous vous etes trouvés et dit oui pour la vie...</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot">🏡</div>
+                    <div class="timeline-content">
+                        <h3>Nouvelle Vie</h3>
+                        <p class="date">Tous ensemble à la maison</p>
+                        <p>Construire votre foyer, nos souvenirs, et vos rêves...</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot">✨</div>
+                    <div class="timeline-content">
+                        <h3>Aujourd'hui</h3>
+                        <p class="date">Toujours amoureux</p>
+                        <p>Et l'histoire continue, plus belle que jamais avec vos trois enfants...</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wishes Section -->
+    <section id="wishes" class="wishes-section">
+        <div class="container">
+            <h2 class="section-title">Messages d'Amour</h2>
+            <div class="wishes-container">
+                <div class="wish-card">
+                    <div class="wish-header">
+                        <span class="avatar">👤</span>
+                        <h4>Sonya</h4>
+                    </div>
+                    <p class="wish-text">Que votre amour continue de grandir année après année. Je vous souhaite que du bonheur.</p>
+                    <div class="wish-hearts">💕💗💖</div>
+                </div>
+                <div class="wish-card featured">
+                    <div class="wish-header">
+                        <span class="avatar">⭐</span>
+                        <h4>Sony</h4>
+                    </div>
+                    <p class="wish-text">Bon anniversaire de mariage Papa et Maman , vous avez été une grande sources d'inspiration et d'amour pour nous . Je ne parle pas souvent de mes émotions mais ça ne veut pas dire que je ne vous aime pas . </p>
+                    <div class="wish-hearts">💝💞💓</div>
+                </div>
+                <div class="wish-card">
+                    <div class="wish-header">
+                        <span class="avatar">👤</span>
+                        <h4>Avec toute notre affection (Enzo, Sonya et mùoi )</h4>
+                    </div>
+                    <p class="wish-text">Puisse chaque jour être aussi magnifique que l'amour que vous partagez.</p>
+                    <div class="wish-hearts">💘💕💗</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Celebration Section -->
+    <section id="celebration" class="celebration-section">
+        <div class="container">
+            <h2 class="section-title">Célébrons Ensemble</h2>
+            <div class="celebration-content">
+                <div class="gift-box" id="giftBox">
+                    <div class="gift-lid"></div>
+                    <div class="gift-body"></div>
+                    <div class="gift-ribbon"></div>
+                    <p class="click-hint">Cliquez pour ouvrir le cadeau !</p>
+                </div>
+                <div class="surprise-message" id="surpriseMessage">
+                    <h3>🎉 Surprise ! 🎉</h3>
+                    <p class="surprise-text">Une vidéo spéciale pour vous...</p>
+                    <a href="https://www.youtube.com/watch?v=3JWTaaS7LdU&pp=ygUPd2hpdG5leSBob3VzdG9u" target="_blank" class="btn-video">
+                        🎬 Regarder la vidéo
+                    </a>
+                    <div class="confetti" id="confetti"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>Fait avec 💕 pour célébrer l'amour éternel</p>
+            <p class="footer-date">Anniversaire de Mariage 2026</p>
+        </div>
+    </footer>
+
+    <!-- Audio player (hidden) -->
+    <audio id="bgMusic" loop>
+        <source src="" type="audio/mp3">
+    </audio>
+    <button class="music-toggle" id="musicToggle">🎵</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
